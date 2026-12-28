@@ -1,0 +1,568 @@
+{
+    "catalogVersion":  "2026-12-29.2",
+    "updatedAt":  "2026-12-29T02:05:00+08:00",
+    "sites":  [
+                  {
+                      "id":  "nexusmods",
+                      "name":  "Nexus Mods（N网）",
+                      "icon":  "N",
+                      "kind":  "综合 MOD 站",
+                      "url":  "https://www.nexusmods.com/",
+                      "tags":  [
+                                   "RPG",
+                                   "动作",
+                                   "射击",
+                                   "独立",
+                                   "综合"
+                               ],
+                      "summary":  "全球最大的综合 MOD 站，绝大多数单机 RPG / 动作 / 射击游戏的 MOD 在这里首发或同步。",
+                      "bestFor":  "上古卷轴 / 辐射 / 星空、巫师 3、赛博朋克 2077、艾尔登法环、博德之门 3、怪物猎人、生化危机、星露谷物语……",
+                      "usage":  [
+                                    "免费注册账号（不注册也能看，但下载大多要登录）。",
+                                    "搜游戏进入专区 → Files 选版本 → 点 Manual Download；免费下载通常要等几秒/有限速。",
+                                    "下载 zip 后按作者说明安装；Vortex / Mod Organizer 2 是 N 网官方/主流配套管理器。",
+                                    "看清游戏版本和 Dependencies（必须的前置 MOD）。"
+                                ],
+                      "tip":  "界面全英文时可用浏览器“翻译此页”。尽量不用“高速下载器”，认准 Files 页原始文件。"
+                  },
+                  {
+                      "id":  "steam-workshop",
+                      "name":  "Steam 创意工坊",
+                      "icon":  "S",
+                      "kind":  "Steam 自带 MOD 平台",
+                      "url":  "https://steamcommunity.com/workshop/",
+                      "tags":  [
+                                   "沙盒",
+                                   "策略",
+                                   "生存",
+                                   "综合"
+                               ],
+                      "summary":  "Steam 自带的 MOD 平台，点订阅就自动下载和更新，最省事；但只有游戏支持创意工坊时才有。",
+                      "bestFor":  "Cities: Skylines、Stellaris、CK3、文明、RimWorld、Left 4 Dead 2、Garry\u0027s Mod、ARK、tModLoader、饥荒联机版、V Rising 等",
+                      "usage":  [
+                                    "Steam 游戏库选中游戏 → 创意工坊 → 搜 MOD → 点“订阅”，Steam 自动下载。",
+                                    "进游戏后在 MOD 菜单里确认启用（多数默认启用，有些要在启动器勾选）。",
+                                    "取消订阅即卸载；创意工坊 MOD 存在 Steam 的 workshop 目录，一般不由外部管理器接管。"
+                                ],
+                      "tip":  "联机游戏里 MOD 必须大家版本一致；别装冲突或多重订阅。"
+                  },
+                  {
+                      "id":  "curseforge",
+                      "name":  "CurseForge",
+                      "icon":  "CF",
+                      "kind":  "综合 MOD 站 + 桌面 App",
+                      "url":  "https://www.curseforge.com/",
+                      "tags":  [
+                                   "沙盒",
+                                   "模拟",
+                                   "生存",
+                                   "综合"
+                               ],
+                      "summary":  "老牌综合 MOD 站，Minecraft、ARK、模拟人生 4、魔兽世界等游戏的主场，也有桌面 App 可一键安装。",
+                      "bestFor":  "Minecraft（Java/基岩）、ARK、模拟人生 4、Palworld、魔兽世界、部分策略游戏",
+                      "usage":  [
+                                    "网页上选游戏 → Files → 选对游戏版本下载；或安装 CurseForge App 一键安装/管理。",
+                                    "Minecraft 要分清 Java 版、加载器（Forge / Fabric / NeoForge）和游戏版本，下错不能用。",
+                                    "模拟人生 4 的 .package / .ts4script 放到 文档\\Electronic Arts\\The Sims 4\\Mods。"
+                                ],
+                      "tip":  "CurseForge App 里有些整合包是一键安装的，但硬盘占用大。"
+                  },
+                  {
+                      "id":  "modrinth",
+                      "name":  "Modrinth",
+                      "icon":  "MR",
+                      "kind":  "Minecraft MOD 站",
+                      "url":  "https://modrinth.com/",
+                      "tags":  [
+                                   "沙盒",
+                                   "Minecraft"
+                               ],
+                      "summary":  "现代、清爽、无广告的 Minecraft MOD 站，下载页干净，也有 Modrinth App。",
+                      "bestFor":  "Minecraft（Fabric / Forge / NeoForge / Quilt）及少量其他沙盒游戏",
+                      "usage":  [
+                                    "选游戏版本 + 加载器类型 → 搜 MOD → Download 下载 .jar。",
+                                    "把 .jar 放进 .minecraft\\mods（先装好对应版本的加载器）。",
+                                    "在 Dependencies 标签把必须的前置 MOD 一起下载。"
+                                ],
+                      "tip":  "不知道选哪个加载器就跟着整合包/服务器/朋友来。"
+                  },
+                  {
+                      "id":  "thunderstore",
+                      "name":  "Thunderstore",
+                      "icon":  "TS",
+                      "kind":  "Unity / BepInEx MOD 社区",
+                      "url":  "https://thunderstore.io/",
+                      "tags":  [
+                                   "独立",
+                                   "联机",
+                                   "Unity",
+                                   "BepInEx"
+                               ],
+                      "summary":  "Unity / BepInEx 游戏的 MOD 大本营，配 r2modman（Thunderstore Mod Manager）可一键管理。",
+                      "bestFor":  "致命公司、GTFO、R.E.P.O.、Valheim、Risk of Rain 2、Content Warning、Against the Storm 等",
+                      "usage":  [
+                                    "进对应游戏社区 → 搜 MOD → 先看 Dependencies 列的前置。",
+                                    "手动装：在文件页 Download zip；或装 r2modman / Thunderstore Mod Manager 一键装（独立 profile，不会污染游戏目录）。",
+                                    "手动装的 zip：plugins/ → BepInEx/plugins、patchers/ → BepInEx/patchers、config/ → BepInEx/config；需要先有 BepInEx。"
+                                ],
+                      "tip":  "Thunderstore 的依赖不会自动同步到别的管理器；手动装时要把依赖 MOD 一起装。"
+                  },
+                  {
+                      "id":  "gamebanana",
+                      "name":  "GameBanana",
+                      "icon":  "GB",
+                      "kind":  "游戏 MOD 社区",
+                      "url":  "https://gamebanana.com/",
+                      "tags":  [
+                                   "任天堂",
+                                   "音游",
+                                   "日系",
+                                   "独立"
+                               ],
+                      "summary":  "任天堂系、音游、动漫风独立游戏、部分动作游戏的 MOD 大社区。",
+                      "bestFor":  "Sonic、任天堂明星大乱斗、星之卡比、部分日系/独立游戏、Minecraft 材质包等",
+                      "usage":  [
+                                    "选游戏 → MODs 分类 → Files 下载。",
+                                    "页面广告非常多：认准站内文件下载按钮，别点大号广告下载。",
+                                    "看每个游戏专区的安装说明/教程；常见形式是替换文件或专用加载器。"
+                                ],
+                      "tip":  "下载的压缩包若带密码，密码通常在页面描述里。"
+                  },
+                  {
+                      "id":  "moddb",
+                      "name":  "ModDB",
+                      "icon":  "DB",
+                      "kind":  "经典 / 大型 MOD 站",
+                      "url":  "https://www.moddb.com/",
+                      "tags":  [
+                                   "经典PC",
+                                   "射击",
+                                   "策略",
+                                   "大型MOD"
+                               ],
+                      "summary":  "老牌单机/经典 PC 游戏 MOD 站，大型总转换（Total Conversion）和独立 MOD 多。",
+                      "bestFor":  "半条命、Doom、雷神之锤、巫师、经典 RTS、老牌单机",
+                      "usage":  [
+                                    "进游戏专区 → Downloads → 选版本 → 用 Mirror 链接下。",
+                                    "大文件建议用浏览器/下载管理器；有的 MOD 是独立安装包，有的是文件覆盖。",
+                                    "先看 Installation 说明，注意原版游戏版本要求。"
+                                ],
+                      "tip":  "老 MOD 的网盘链接可能失效，优先看最近更新的文件。"
+                  },
+                  {
+                      "id":  "modio",
+                      "name":  "mod.io",
+                      "icon":  "M",
+                      "kind":  "官方 MOD 平台",
+                      "url":  "https://mod.io/",
+                      "tags":  [
+                                   "官方平台",
+                                   "沙盒",
+                                   "射击",
+                                   "模拟"
+                               ],
+                      "summary":  "面向“有官方 MOD 支持”的游戏平台，很多游戏内置了 mod.io 浏览器，点订阅即可。",
+                      "bestFor":  "博德之门 3、Farming Simulator、SnowRunner、Deep Rock Galactic、Insurgency: Sandstorm 等",
+                      "usage":  [
+                                    "可直接在游戏的官方 MOD 菜单里浏览、订阅、更新。",
+                                    "或上 mod.io 网页登录账号 → 订阅/下载，游戏里同步。",
+                                    "版本要与游戏一致，有些游戏需开启“允许跨平台模组”选项。"
+                                ],
+                      "tip":  "mod.io 的账号可以和游戏账号关联，但不同游戏是分开的社区。"
+                  },
+                  {
+                      "id":  "bethesda-creations",
+                      "name":  "Bethesda Creations",
+                      "icon":  "BC",
+                      "kind":  "Bethesda 官方平台",
+                      "url":  "https://creations.bethesda.net/",
+                      "tags":  [
+                                   "RPG",
+                                   "Bethesda",
+                                   "官方平台"
+                               ],
+                      "summary":  "Bethesda 官方创作平台（Skyrim、Starfield、Fallout 等），有免费也有付费创作。",
+                      "bestFor":  "上古卷轴 5、星空、辐射 4 等 Bethesda 游戏",
+                      "usage":  [
+                                    "在游戏内 Creations 菜单或官网登录 Bethesda 账号。",
+                                    "选免费/付费内容 → 订阅/购买 → 在游戏内 MOD 管理器加载。",
+                                    "付费内容绑定账号，换平台不通用。"
+                                ],
+                      "tip":  "大型免费 MOD 仍多在 Nexus；Creations 适合官方内容/主机玩家。"
+                  },
+                  {
+                      "id":  "paradox-mods",
+                      "name":  "Paradox Mods",
+                      "icon":  "PX",
+                      "kind":  "官方 MOD 平台",
+                      "url":  "https://mods.paradoxplaza.com/",
+                      "tags":  [
+                                   "策略",
+                                   "官方平台"
+                               ],
+                      "summary":  "Paradox 官方 MOD 平台，覆盖 P 社的群星、十字军之王、钢铁雄心、欧陆风云等。",
+                      "bestFor":  "Stellaris、Crusader Kings III、Hearts of Iron IV、Europa Universalis IV 等",
+                      "usage":  [
+                                    "登录 Paradox 账号 → 选游戏 → 订阅 MOD。",
+                                    "进游戏/启动器的 Mods 里启用。",
+                                    "和 Steam 创意工坊同时存在；联机或成就时大家尽量用同一来源与版本。"
+                                ],
+                      "tip":  "Paradox 游戏更新经常让老 MOD 失效，注意版本号。"
+                  },
+                  {
+                      "id":  "factorio",
+                      "name":  "Factorio Mod Portal",
+                      "icon":  "F",
+                      "kind":  "官方 MOD 站",
+                      "url":  "https://mods.factorio.com/",
+                      "tags":  [
+                                   "沙盒",
+                                   "策略",
+                                   "官方平台"
+                               ],
+                      "summary":  "Factorio 官方 MOD 站，基本是 Factorio MOD 的唯一来源。",
+                      "bestFor":  "Factorio（异星工厂）",
+                      "usage":  [
+                                    "注册账号 → 选支持的游戏版本 → 下载 zip。",
+                                    "把 zip 放入 %APPDATA%\\Factorio\\mods，或在游戏内 Mods 界面直接安装。",
+                                    "多人联机要求所有人游戏版本与 MOD 列表完全一致。"
+                                ],
+                      "tip":  "大型 overhaul（如 Space Exploration、Krastorio 2）要预留很多硬盘并注意兼容。"
+                  },
+                  {
+                      "id":  "gta5-mods",
+                      "name":  "GTA5-Mods",
+                      "icon":  "G",
+                      "kind":  "GTA MOD 站",
+                      "url":  "https://www.gta5-mods.com/",
+                      "tags":  [
+                                   "GTA",
+                                   "开放世界",
+                                   "射击"
+                               ],
+                      "summary":  "GTA V MOD 最大的下载站，车辆、人物、地图、脚本 MOD 都有。",
+                      "bestFor":  "GTA V / GTA Online（仅单机或允许的私服环境，切勿带入官方线上）",
+                      "usage":  [
+                                    "选分类（Vehicles/Scripts/Maps 等）→ 选版本 → 下载。",
+                                    "很多 MOD 需要 OpenIV、Script Hook V、.NET、LUA 等前置，看描述/README 安装。",
+                                    "装前复制备份原文件；不要在官方线上模式使用任何 MOD。"
+                                ],
+                      "tip":  "GTA V 更新常导致 Script Hook V 等失效，等作者适配。"
+                  },
+                  {
+                      "id":  "overtake",
+                      "name":  "Overtake（原 RaceDepartment）",
+                      "icon":  "OV",
+                      "kind":  "赛车模拟社区",
+                      "url":  "https://www.overtake.gg/",
+                      "tags":  [
+                                   "赛车",
+                                   "模拟",
+                                   "竞速"
+                               ],
+                      "summary":  "赛车模拟 MOD / 赛道的专业性社区（原 RaceDepartment）。",
+                      "bestFor":  "Assetto Corsa、Assetto Corsa Competizione、rFactor、F1、Forza 等赛车游戏",
+                      "usage":  [
+                                    "注册 → Downloads → 按游戏 / 车辆 / 赛道下载。",
+                                    "Assetto Corsa 推荐用 Content Manager 安装车/赛道。",
+                                    "注意版本要求（如 CSP、Pure、Sol 等画质插件）与文件是否完整。"
+                                ],
+                      "tip":  "赛车 MOD 常有版权/再分发限制，别二次打包传播。"
+                  },
+                  {
+                      "id":  "loverslab",
+                      "name":  "LoversLab",
+                      "icon":  "LL",
+                      "kind":  "成人向 MOD 社区",
+                      "url":  "https://www.loverslab.com/",
+                      "tags":  [
+                                   "Bethesda",
+                                   "RPG",
+                                   "成人向"
+                               ],
+                      "summary":  "成人向 MOD 社区，以上古卷轴、辐射等 Bethesda 游戏为主。",
+                      "bestFor":  "上古卷轴 5、辐射 4 等（仅限成年人）",
+                      "usage":  [
+                                    "注册登录 → 进入对应游戏板块 → 下载。",
+                                    "很多 MOD 需要作者指定的前置（BodySlide、HDT-SMP、FNIS/Nemesis 等），仔细看说明。",
+                                    "注意隐私、合规与内容分级；不感兴趣可直接忽略此站。"
+                                ],
+                      "tip":  "此站有大量 18+ 内容，请按需并遵守当地法律。"
+                  },
+                  {
+                      "id":  "wabbajack",
+                      "name":  "Wabbajack",
+                      "icon":  "WJ",
+                      "kind":  "整合包自动安装器",
+                      "url":  "https://www.wabbajack.org/",
+                      "tags":  [
+                                   "Bethesda",
+                                   "RPG",
+                                   "整合包"
+                               ],
+                      "summary":  "把几十上百个 MOD 组成的一整套“Modlist”自动安装到本地的工具，适合想直接玩整合的人。",
+                      "bestFor":  "上古卷轴 5、辐射 4、星空等大型整合包",
+                      "usage":  [
+                                    "下载 Wabbajack 客户端 → 选一个 Modlist → 按提示登录 Nexus（很多 list 要 Nexus 会员/API Key）。",
+                                    "准备足够硬盘（几十 GB）和下载时间；Wabbajack 会按清单自动下装。",
+                                    "装好后从 MO2 启动；自己再改 MOD 时注意排序和冲突。"
+                                ],
+                      "tip":  "不是所有 Modlist 都含全部文件，有些需要你自己下少数 MOD。"
+                  },
+                  {
+                      "id":  "3dm-mod",
+                      "name":  "3DM MOD 站",
+                      "icon":  "3DM",
+                      "kind":  "中文综合 MOD 站",
+                      "url":  "https://mod.3dmgame.com/",
+                      "tags":  [
+                                   "中文",
+                                   "综合",
+                                   "动作",
+                                   "热门单机"
+                               ],
+                      "summary":  "中文综合 MOD 站，热门单机更新快，找中文整合包/搬运方便。",
+                      "bestFor":  "黑神话：悟空、怪物猎人、生化危机、艾尔登法环、无双系列、热门中文单机等",
+                      "usage":  [
+                                    "搜游戏名 → 进专区 → 下载资源（可能需注册/回复）。",
+                                    "当心页面上的“高速下载器”广告，选普通下载/网盘原始链接。",
+                                    "国内搬运/整合包版本可能滞后或夹带插件；尽量找作者原帖/授权搬运。"
+                                ],
+                      "tip":  "国内站资源常带一堆广告，下载前先看评论区/更新时间。"
+                  },
+                  {
+                      "id":  "ali213-patch",
+                      "name":  "游侠网补丁站",
+                      "icon":  "AL",
+                      "kind":  "中文补丁/资源站",
+                      "url":  "https://patch.ali213.net/",
+                      "tags":  [
+                                   "中文",
+                                   "补丁",
+                                   "修改器",
+                                   "综合"
+                               ],
+                      "summary":  "老牌中文补丁/修改器/资源站，热门单机汉化、升级档、修改器多。",
+                      "bestFor":  "热门单机游戏、汉化补丁、修改器、部分 MOD 整合包",
+                      "usage":  [
+                                    "搜游戏名 → 选资源 → 下载。",
+                                    "当心广告下载器与捆绑安装；优先选普通下载。",
+                                    "用前备份存档；修改器/补丁注意匹配游戏版本。"
+                                ],
+                      "tip":  "本站适合找汉化/补丁，不适合作为 MOD 首选。"
+                  },
+                  {
+                      "id":  "caimogu",
+                      "name":  "踩蘑菇",
+                      "icon":  "CG",
+                      "kind":  "中文怪猎等社区",
+                      "url":  "https://www.caimogu.cc/",
+                      "tags":  [
+                                   "中文",
+                                   "怪物猎人",
+                                   "动作",
+                                   "社区"
+                               ],
+                      "summary":  "中文怪物猎人等社区，MOD、教程、作者发布帖很多，也有其他热门单机交流。",
+                      "bestFor":  "怪物猎人：荒野 / 崛起 / 世界 等中文玩家社区",
+                      "usage":  [
+                                    "注册登录 → 进对应游戏圈/分区 → 搜/看精华帖。",
+                                    "找作者的发布帖和说明，注意版本、前置与安装步骤。",
+                                    "很多资源在附件/评论里，按帖内步骤走。"
+                                ],
+                      "tip":  "中文社区的整合包/搬运同样要防捆绑与过时版本。"
+                  },
+                  {
+                      "id":  "smapi-mods",
+                      "name":  "SMAPI Mod 兼容列表",
+                      "icon":  "SM",
+                      "kind":  "MOD 索引 / 兼容性查询",
+                      "url":  "https://smapi.io/mods",
+                      "tags":  [
+                                   "星露谷",
+                                   "索引",
+                                   "工具"
+                               ],
+                      "summary":  "星露谷物语的 MOD 兼容性列表：按游戏版本/分类查看哪些 MOD 可用、需要哪些前置、去哪下。",
+                      "bestFor":  "星露谷物语（Stardew Valley）",
+                      "usage":  [
+                                    "按游戏版本或分类搜索 → 点开看介绍、依赖和下载链接（多数跳转 Nexus）。",
+                                    "装任何 MOD 前先装 SMAPI（本管理器前置仓库可一键装）。",
+                                    "把需要的依赖 MOD 一起下载；更新游戏后先查兼容性再升。"
+                                ],
+                      "tip":  "列表里标了“compatible/incompatible/obsolete”，下载前看清楚。"
+                  },
+                  {
+                      "id":  "fluffy",
+                      "name":  "Fluffy Mod Manager",
+                      "icon":  "FM",
+                      "kind":  "RE 引擎 MOD 管理器",
+                      "url":  "https://www.fluffyquack.com/",
+                      "tags":  [
+                                   "怪猎",
+                                   "生化",
+                                   "鬼泣",
+                                   "工具"
+                               ],
+                      "summary":  "RE 引擎游戏（怪猎、生化、鬼泣等）的经典 MOD 管理器，下载 zip 拖进去启用即可。",
+                      "bestFor":  "怪物猎人：崛起、生化危机 2 / 3 / 4 / 7 / 8、鬼泣 5 等 RE 引擎作品",
+                      "usage":  [
+                                    "下载解压 → 首次运行选择对应游戏 → 把 MOD zip 拖进窗口 → 打开 Enable 开关。",
+                                    "游戏更新后可能要不更新管理器或 MOD。",
+                                    "如果使用本管理器：类型一游戏的前置 REFramework 可自动部署，直接拖 zip 也能达到同样效果。"
+                                ],
+                      "tip":  "它只管“解压到游戏目录”的 MOD；用法先看站内说明。"
+                  },
+                  {
+                      "id":  "mo2",
+                      "name":  "Mod Organizer 2",
+                      "icon":  "MO",
+                      "kind":  "专业 MOD 管理器",
+                      "url":  "https://www.modorganizer.org/",
+                      "tags":  [
+                                   "Bethesda",
+                                   "RPG",
+                                   "工具"
+                               ],
+                      "summary":  "专业 MOD 管理器：带虚拟文件系统、冲突检测和拖拽排序，是 Bethesda 系重度 MOD 场景的主流选择。",
+                      "bestFor":  "上古卷轴、辐射、星空等有大量 MOD / 需要排序的游戏",
+                      "usage":  [
+                                    "安装 MO2 → 首次运行选择游戏实例 → 安装/管理 MOD。",
+                                    "左侧勾选启用、拖拽排序；右侧显示冲突。",
+                                    "配合 LOOT 排序、xEdit 查冲突；从 MO2 启动游戏。"
+                                ],
+                      "tip":  "Nexus 的 Vortex 更傻瓜；MO2 更适合重度折腾。"
+                  }
+              ],
+    "tools":  [
+                  {
+                      "id":  "cheat-engine",
+                      "name":  "Cheat Engine 7.7 中文版（小莫 / 3DM）",
+                      "badge":  "CE",
+                      "version":  "7.7",
+                      "category":  "内存扫描 / CT 表修改器",
+                      "kind":  "download",
+                      "description":  "Cheat Engine 7.7 简体中文便携版（小莫汉化，3DM Mod站发布）。管理器安装包已内置一份，解压即可用，不需要再运行容易捆绑推广软件的原版安装器；也可以打开 3DM 发布页手动下载，或填写自定义下载地址让管理器获取后续版本。",
+                      "recommended":  [
+                                          "艾尔登法环",
+                                          "黑神话：悟空",
+                                          "怪物猎人：荒野 / 崛起 / 世界（离线）",
+                                          "生化危机 2 / 4 / 7 / 8",
+                                          "鬼泣 5",
+                                          "绝大多数单机游戏"
+                                      ],
+                      "guide":  [
+                                    "点「▶ 解压并使用 CE 7.7 中文版」：管理器会把内置的 CheatEngine77-cn.zip 解压到数据目录的 tools\\cheat-engine 并启动 Cheat Engine.exe。若内置包被删除，可点重新下载（从官方仓库或你在「自定义下载地址」里填写的地址）。",
+                                    "想换新版或镜像：展开卡片里的「自定义下载地址」，填入可信的 CheatEngine77-cn.zip 下载 URL 并保存，再点「重新下载/更新」；之后可在同一个地方点「删除自定义地址」恢复默认。自定义地址只保存在本机、不做官方 SHA-256 校验，只填写你信任的来源。",
+                                    "3DM Mod站发布页（小莫）：https://mod.3dmgame.com/mod/140848 。本管理器不再提供 Cheat Engine 官方英文安装器；如果手动到别处下载安装器，请选自定义安装并取消 RAV 等捆绑组件。",
+                                    "自己改数值：打开 CE → 点左上角电脑图标选择游戏进程 → 输入当前数值（如金币）点「首次扫描」→ 回游戏让数值变化 → 输入新值点「再次扫描」→ 把剩下的地址双击加入下方列表后修改。",
+                                    "用现成表：到 Fearless Revolution 搜游戏名 + \"Cheat Engine\"，下载 .CT 文件 → CE 菜单 File → Load CT File... → 勾选要用的功能。",
+                                    "只用于单人离线；联机/带反作弊（EAC、BattlEye 等）的游戏不要开。修改器/游戏汉化包可能被杀软按 HackTool 风险项误报，只从可信来源下载。"
+                                ],
+                      "url":  "https://mod.3dmgame.com/mod/140848",
+                      "download":  {
+                                       "url":  "https://github.com/LHJSHL/my-mod-manager-releases/releases/latest/download/CheatEngine77-cn.zip",
+                                       "fileName":  "CheatEngine77-cn.zip",
+                                       "size":  41161372,
+                                       "sha256":  "23d1191d71e68acf3c3dd4a47c654f52b8d704c8010554214cadcc86a943a72c"
+                                   }
+                  },
+                  {
+                      "id":  "wemod",
+                      "name":  "WeMod",
+                      "badge":  "WM",
+                      "version":  "以官网为准",
+                      "category":  "一站式修改器平台",
+                      "kind":  "link",
+                      "description":  "现代界面的一站式修改器平台：打开后自动识别游戏，提供现成的作弊选项（无限生命、无限弹药、资源等），点开关就能用。最适合不想折腾的小白；免费可用，部分功能需要 Pro。管理器只打开官方页面，由浏览器下载安装。",
+                      "recommended":  [
+                                          "黑神话：悟空",
+                                          "艾尔登法环",
+                                          "怪物猎人：世界 / 崛起 / 荒野（离线）",
+                                          "生化危机系列",
+                                          "鬼泣 5",
+                                          "大量主流单机游戏"
+                                      ],
+                      "guide":  [
+                                    "点「打开官方页面」手动下载并安装 WeMod（下载位置由浏览器决定，安装目录按安装向导选择）。管理器不再自动下载 WeMod：官网 /download/direct 每次生成的安装器字节会变化，固定 SHA-256 无法可靠校验，之前会出现校验失败或无法更新目录。",
+                                    "先在 WeMod 里搜索你玩的游戏 → 先启动游戏（单人离线）→ 进入游戏后回到 WeMod 点 Play / 准备就绪。",
+                                    "在 WeMod 窗口里打开需要的作弊开关（无限生命、无限弹药、资源等），没有的功能可以用 Get More Mods 搜社区表。",
+                                    "只用于单人离线；联机/竞技/反作弊游戏不要开。"
+                                ],
+                      "url":  "https://www.wemod.com/"
+                  },
+                  {
+                      "id":  "fling",
+                      "name":  "风灵月影（FLiNG Trainer）",
+                      "badge":  "风",
+                      "version":  "按游戏分开发布",
+                      "category":  "中文修改器",
+                      "kind":  "link",
+                      "description":  "国内最常用的免费中文修改器。作者风灵月影为每个游戏单独制作一个修改器 .exe，界面是一排中文选项（无限生命、秒杀、无限资源等），先开游戏再开修改器按快捷键即可。",
+                      "recommended":  [
+                                          "怪物猎人：荒野",
+                                          "怪物猎人：崛起 / 世界",
+                                          "黑神话：悟空",
+                                          "艾尔登法环",
+                                          "生化危机 2 / 4 / 7 / 8",
+                                          "鬼泣 5",
+                                          "大多数热门单机"
+                                      ],
+                      "guide":  [
+                                    "点「打开官方页面」→ 在网站搜游戏的英文名（或去 3DM 论坛搜风灵月影本人的发布帖）；",
+                                    "下载对应游戏、对应版本的 trainer（通常是单个 .exe）。先启动游戏进入存档，再双击运行修改器；",
+                                    "在修改器窗口里点开关或按提示的快捷键（数字键/小键盘）启用/关闭功能；",
+                                    "每款 trainer 只对应一个游戏的一个版本，游戏更新后可能需要等作者更新；",
+                                    "只用于单人离线；只从官方站或原作者帖下载，第三方镜像站容易有捆绑软件。"
+                                ],
+                      "url":  "https://www.flingtrainer.com/"
+                  },
+                  {
+                      "id":  "fearlessrevolution",
+                      "name":  "Fearless Revolution（CE CT 表社区）",
+                      "badge":  "FR",
+                      "version":  "社区",
+                      "category":  "Cheat Engine 表 / 社区",
+                      "kind":  "link",
+                      "description":  "全球最大的 Cheat Engine 表格（.CT 表）社区。装好 Cheat Engine 后，可以在这里找几乎所有热门单机的现成 CT 表，加载后直接勾选功能，比自己做表省事很多。",
+                      "recommended":  [
+                                          "艾尔登法环",
+                                          "生化危机 4 重制版",
+                                          "黑神话：悟空",
+                                          "怪物猎人：荒野 / 崛起 / 世界",
+                                          "鬼泣 5",
+                                          "绝大多数有 CE 表的单机"
+                                      ],
+                      "guide":  [
+                                    "先装好 Cheat Engine（左边卡片点下载并运行安装程序）。",
+                                    "点「打开官方页面」→ 搜 \"游戏名 + Cheat Engine\" 或进入对应游戏子版 → 下载最新的 .CT 表（有些帖子需要注册/登录）。",
+                                    "打开 Cheat Engine → File → Load CT File... 选择刚下载的 .CT → 选中游戏进程 → 按表内说明勾选功能（有些需要热键或脚本激活）。",
+                                    "注意表里标注的游戏版本；版本不符可能不生效。只用于单人离线。"
+                                ],
+                      "url":  "https://fearlessrevolution.com/"
+                  },
+                  {
+                      "id":  "nexusmods",
+                      "name":  "Nexus Mods",
+                      "badge":  "N",
+                      "version":  "社区",
+                      "category":  "修改类 MOD / 工具社区",
+                      "kind":  "link",
+                      "description":  "最大的 MOD 网站，也有大量“修改类 MOD / 作弊菜单 / 练习工具 / QoL”。适合愿意用 MOD 管理器或手动安装的玩家；部分下载需要免费账号，并且有下载限速。",
+                      "recommended":  [
+                                          "怪物猎人：荒野",
+                                          "怪物猎人：崛起",
+                                          "星露谷物语",
+                                          "生化危机 4 重制版",
+                                          "很多支持 MOD 的单机游戏（看游戏分区）"
+                                      ],
+                      "guide":  [
+                                    "点「打开官方页面」→ 找到游戏分区 → 在 Mods 里搜 \"cheat\" / \"trainer\" / \"easy\" / \"QoL\" 或看热门排行；",
+                                    "看清说明与游戏版本；下载后按作者说明安装（有些是文件放游戏目录，有些用管理器导入）；",
+                                    "如果它其实是一个独立 .exe 修改器，用法和风灵月影类似：先开游戏再开修改器；",
+                                    "只用于单人离线；尊重作者授权，不要二次分发别人的 MOD。"
+                                ],
+                      "url":  "https://www.nexusmods.com/"
+                  }
+              ]
+}
