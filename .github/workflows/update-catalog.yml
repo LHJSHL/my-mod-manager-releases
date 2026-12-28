@@ -1,6 +1,12 @@
 name: Update remote catalog
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/update-catalog.mjs'
+      - '.github/workflows/update-catalog.yml'
+      - 'catalog.json'
   schedule:
     # 每天 10:20（北京时间）检查一次上游
     - cron: '20 2 * * *'
